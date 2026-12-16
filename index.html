@@ -103,7 +103,7 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <a href="#notes"><small>02</small>筆記與子頁面</a>
 <a href="#tasks"><small>03</small>便籤與提醒</a>
 <a href="#calendar"><small>04</small>日曆與行程</a>
-<a href="#table"><small>05</small>表格與公式</a>
+<a href="#table"><small>05</small>記帳表與試算表</a>
 <a href="#keys"><small>06</small>常用快捷鍵</a>
 <a href="#data"><small>07</small>儲存與同步</a>
 <a href="#updates"><small>08</small>更新與設定</a>
@@ -165,7 +165,7 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <article id="tasks"><h2><small>03</small>便籤與提醒</h2>
 <p>按 <kbd>Ctrl + Q</kbd> 開啟「便簽與提醒」。在上方輸入，紙間就會自動記錄時間並儲存。按「完成便簽」或 <kbd>Ctrl + Enter</kbd> 開始下一張。便簽只列在左側「便簽」，移入一般筆記本後才會出現在「所有筆記」。</p>
 <ol>
-<li><h3>自訂小窗</h3><p>點右上角「Aa」調整便簽大小與不透明度。Windows 版可按住標題拖曳，使用「−」最小化或「×」關閉。按 Ctrl + Q 可重新叫出。</p></li>
+<li><h3>自訂小窗</h3><p>點右上角「Aa」調整便簽大小與不透明度。按住標題旁的六點或標題列空白處拖曳。Windows 版會記住放開的位置，使用「−」最小化或「×」關閉。按 Ctrl + Q 可重新叫出。</p></li>
 <li><h3>加入提醒</h3><p>在輸入框下方勾選「加入提醒」，便簽就會出現在同一個小窗的清單。時間可留白，指定時間的項目會按到期順序排列。</p></li>
 <li><h3>把清單留在桌面</h3><p>按清單下方的「獨立視窗」，或點一下 Windows 系統匣裡的勾選圖示。即使主視窗關閉，置頂小窗仍可使用。</p></li>
 <li><h3>完成或調整</h3><p>勾選後，項目會移入「已完成」，可隨時展開恢復。點標題查看原文，點「⋯」調整時間或取消追蹤，原便簽會保留。</p></li>
@@ -181,7 +181,10 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <dt>匯出與提醒</dt><dd>按「⋯」匯出 <code>.ics</code> 行事曆檔或開啟桌面提醒。按右上「關閉」回到筆記本。</dd>
 </dl>
 </article>
-<article id="table"><h2><small>05</small>表格與公式</h2>
+<article id="table"><h2><small>05</small>記帳表與試算表</h2>
+<dl><dt>記一筆</dt><dd>從左側或首頁開啟「記帳表」，按「＋ 記一筆」選支出、收入或轉帳。輸入新台幣金額、分類、日期和帳戶，再按「加入明細」。點既有明細能修改或刪除。</dd>
+<dt>查帳與預算</dt><dd>點上方月份切換期間，按「設定預算」輸入當月支出上限。點支出分類查看明細，也能依帳戶、類型或關鍵字篩選。轉帳不列入收支。每個工作空間有獨立帳本，啟用 Google 同步後會隨筆記同步，請將各裝置都升級到 1.4.0 或以上。</dd>
+<dt>計算機</dt><dd>金額欄可直接輸入 <code>120+35*2</code>。也可以按 <kbd>Alt + C</kbd> 開啟計算機，再按「帶入金額」。筆記內輸入 <code>/calc</code> 可把結果插入內文，<code>/expense</code> 開啟記帳表，<code>/chart</code> 插入舊版記帳圖表。</dd></dl>
 <p>輸入 <code>/sheet</code> 插入試算表範例，或點選一般表格後按「fx 公式與欄位」。第一列包含標題，欄位由 A 開始。</p>
 <dl><dt>計算小計</dt><dd><code>=B2*C2</code>　將 B2 的數量乘以 C2 的單價。</dd>
 <dt>加總一欄</dt><dd><code>=SUM(D2:D10)</code>　加總 D2 到 D10 的金額。</dd>
@@ -191,6 +194,8 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <article id="keys"><h2><small>06</small>常用快捷鍵</h2>
 <div class="keys"><div>便簽與提醒<kbd>Ctrl + Q</kbd></div>
 <div>完成這張便簽<kbd>Ctrl + Enter</kbd></div>
+<div>紙間計算機<kbd>Alt + C</kbd></div>
+<div>Windows 計算機<kbd>Ctrl + Alt + C</kbd></div>
 <div>搜尋筆記<kbd>Ctrl + K</kbd></div>
 <div>開啟指令<kbd>Ctrl + /</kbd></div>
 <div>側欄頁面重新命名<kbd>F2</kbd></div>
@@ -198,7 +203,7 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <div>插入試算表<kbd>/sheet</kbd></div>
 <div>試算表向下填滿<kbd>Ctrl + D</kbd></div>
 <div>關閉目前選單<kbd>Esc</kbd></div></div>
-<p>Windows 系統匣程式執行時，在其他程式中也能按 Ctrl + Q 叫出置頂小窗。網頁版限頁內使用，瀏覽器若已占用快捷鍵，可直接點「便簽與提醒」。若快速便簽的按鍵與其他程式衝突，可把 <code>hotkey.txt</code> 裡的 Q 改成其他單一英文字母，再完整結束並重開紙間。</p>
+<p>Windows 系統匣程式執行時，在其他程式中也能按 Ctrl + Q 叫出置頂小窗，或按 Ctrl + Alt + C 開啟 Windows 計算機。網頁版限頁內使用，瀏覽器若已占用快捷鍵，可直接點「便簽與提醒」。若快速便簽的按鍵與其他程式衝突，可把 <code>hotkey.txt</code> 裡的 Q 改成其他單一英文字母，再完整結束並重開紙間。</p>
 </article>
 <article id="data"><h2><small>07</small>儲存與同步</h2>
 <p><strong>筆記保存在這台電腦的 Windows 使用者設定檔。</strong> 可攜版使用專屬的 Edge 資料夾，與一般瀏覽器和網頁版分開。請保留 <code>%LOCALAPPDATA%\Folio\Browser</code>，清除這裡的資料可能造成筆記遺失。</p>
@@ -224,7 +229,7 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <p>使用上有任何問題或建議，歡迎來信。請附上紙間版本、Windows 版本和發生問題的步驟。若附上截圖，請先遮住私人筆記與帳號資料。</p>
 <a class="mail" href="mailto:tomclancy2033@gmail.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>tomclancy2033@gmail.com</a>
 </article>
-<footer><span>紙間 Folio　·　Windows 1.3.0</span><a href="#top">回到頁首</a></footer>
+<footer><span>紙間 Folio　·　Windows 1.4.0</span><a href="#top">回到頁首</a></footer>
 </main></div>
 <script>
 'use strict';
