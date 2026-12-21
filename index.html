@@ -144,20 +144,25 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 </g></svg></div>
 <p id="empty" role="status" hidden>找不到這個關鍵字。<button type="button">顯示全部章節</button></p>
 <article id="start"><h2><small>01</small>快速開始</h2>
+<p><strong>第一次使用 Windows 版</strong>　<a href="https://github.com/KevinQTLai/folio-releases/releases/latest/download/Folio-Setup.exe">下載安裝程式 Folio-Setup.exe</a>，確認安裝後從開始功能表開啟「紙間 Folio」。只會安裝到目前使用者帳號。若偏好可攜版，請依下方步驟操作。兩種方式擇一即可。</p>
+<p>此版本尚無 Windows 發行者憑證，可能出現 SmartScreen 提醒。請確認檔案來自紙間發行頁，來源不明時請勿執行。已安裝的使用者請從程式內更新。</p>
 <ol>
 <li><h3>下載並完整解壓縮</h3><p>按右上角「下載 Windows 版」，在 <code>Folio-Windows-Product.zip</code> 上按右鍵，選「全部解壓縮」。請挑一個固定的資料夾，保留裡面的 <code>dist</code>。</p></li>
 <li><h3>雙擊 Folio.exe</h3><p>第一次開啟時選「先離線使用」。不必註冊，也不需要 GitHub 或 ChatGPT 帳號。電腦需有 Microsoft Edge 和 .NET Framework 4.x。</p></li>
-<li><h3>寫下第一篇筆記</h3><p>在總覽點「空白頁面」，輸入標題和內容。紙間會自動儲存。關閉頁面後，可從左側「私人頁面」或「所有筆記」重新開啟。</p></li>
+<li><h3>寫下第一篇筆記</h3><p>點「快速新增 → 新增筆記」，輸入標題和內容。紙間會自動儲存。關閉頁面後，可從左側「我的筆記本」或「所有筆記」重新開啟。</p></li>
 </ol>
 <p class="tip"><strong>已經有舊版？</strong> 先看<a href="#updates">如何更新</a>。從 1.2.0 或更舊版本升級到 1.3.0，請下載完整 ZIP。</p>
 </article>
 <article id="notes"><h2><small>02</small>筆記與子頁面</h2>
+<p>首頁列出待辦、今日行程、最近筆記、最愛及本月收支。按「自訂首頁」拖曳或點箭頭排序，每區可選半列、整列或隱藏。從「設定 → 一般 → 啟動頁面」選擇開啟紙間後先看到的畫面。</p>
+<p>拖曳桌機側欄邊界調整寬度，拖動筆記本名稱可以排序。頁面選單可將常用筆記置頂。按 <kbd>Ctrl + K</kbd> 搜尋筆記、待辦、行程、帳務或快速動作，用方向鍵選取後按 Enter。帳密頁面只搜尋標題及分類。</p>
+<p>編輯筆記時，輸入 <code>/remind</code> 設定提醒、<code>/event</code> 排入日曆、<code>/entry</code> 記一筆。已連結的行程和明細可在筆記底部重新開啟。</p>
 <dl>
 <dt>新增子頁面</dt><dd>將游標移到左側頁面，按旁邊的「＋」。也可以在內文輸入 <code>/page</code>。點編輯器上方的路徑可回到上一層。</dd>
 <dt>插入內容</dt><dd>在新的一行輸入 <kbd>/</kbd>，接著輸入「待辦」「標題」或「圖片」。用方向鍵選擇，按 <kbd>Enter</kbd> 插入，按 <kbd>Esc</kbd> 收起。</dd>
 <dt>整理頁面</dt><dd>在側欄頁面上按右鍵或「⋯」，可以重新命名、加入最愛、移動、建立副本或刪除。變更封面時可用內建插畫、搜尋圖庫或上傳自己的圖片。</dd>
-<dt>介面風格</dt><dd>預設使用「山嵐」配色和湖畔插畫。開啟「設定 → 閱讀與便簽外觀 → 調整外觀」，將「介面風格」切回「經典」，即可恢復原本的配色與插畫。這項設定只套用在目前裝置。</dd>
-<dt>字型與大小</dt><dd>開啟「設定 → 閱讀與便簽外觀 → 調整外觀」，用預覽選擇筆記字型和字級。已手動指定字型或大小的段落保留原格式。</dd>
+<dt>介面風格</dt><dd>預設使用「山嵐」配色和湖畔插畫。開啟「設定 → 外觀 → 閱讀與便簽外觀 → 調整外觀」，將「介面風格」切回「經典」，即可恢復原本的配色與插畫。這項設定只套用在目前裝置。</dd>
+<dt>字型與大小</dt><dd>開啟「設定 → 外觀 → 閱讀與便簽外觀 → 調整外觀」，用預覽選擇筆記字型和字級。已手動指定字型或大小的段落保留原格式。</dd>
 <dt>加密帳密表</dt><dd>從首頁選「帳密表」或輸入 <code>/vault</code>。建立至少 12 個字元的密語並妥善保管，遺失後無法復原。可搜尋服務、網址與帳號，分別複製帳號和密碼。展開「產生隨機密碼」可選擇長度與符號。按「加密儲存」後再鎖定，閒置 5 分鐘會自動鎖定。複製的密碼可能留在系統剪貼簿記錄。</dd>
 <dt>解除或啟用加密</dt><dd>解鎖後，點「解除加密」，再次輸入目前密語並確認。也可以在建立時另選「建立未加密帳密表」。未加密的密碼會以明文存於筆記，開啟同步時也會存到 Google Drive。任何能讀取資料的人都能取得密碼。按「啟用加密」可重新設定密語，舊副本仍可能有明文。含帳密表的頁面無法分享快照。</dd>
 <dt>舊帳密表</dt><dd>舊的明文表格需按「明文帳密表 · 轉為加密」。已分享、備份或同步過的舊內容可能保有明文，建議更換曾曝光的密碼。原有單筆加密資料仍可用原密語開啟。</dd>
@@ -165,10 +170,12 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 </dl>
 </article>
 <article id="tasks"><h2><small>03</small>便籤與提醒</h2>
-<p>按 <kbd>Ctrl + Q</kbd> 開啟「便簽與提醒」。在上方輸入，紙間就會自動記錄時間並儲存。按「完成便簽」或 <kbd>Ctrl + Enter</kbd> 直接加入待辦提醒。若只想留文字，按「僅記錄」。在左側「工作空間」點「便簽」，可切換「待辦」、「已完成」和「僅記錄」。移入一般筆記本後才會出現在「所有筆記」。</p>
+<p>按待辦旁的時鐘可標記重要、延後 10 分鐘，或指定時間後選擇每天、每週、每月重複。勾選重複待辦會立即排下一次，可在提醒設定查看上次完成時間。一般待辦勾選後移到「已完成」。</p>
+<p>在「設定 → 一般 → 桌面提醒」允許通知。請保持筆記本或便簽小窗開啟。裝置休眠或瀏覽器暫停背景分頁時，提醒可能延遲到下次開啟。</p>
+<p>按 <kbd>Ctrl + Q</kbd> 開啟「便簽與提醒」。在上方輸入，紙間就會自動記錄時間並儲存。按「完成便簽」或 <kbd>Ctrl + Enter</kbd> 直接加入待辦提醒。若只想留文字，按「僅記錄」。在左側「工作空間」點「便簽與待辦」，可切換「待辦」、「已完成」和「僅記錄」。移入一般筆記本後才會出現在「所有筆記」。</p>
 <ol>
 <li><h3>自訂小窗</h3><p>點右上角「Aa」調整便簽大小與不透明度。按住標題旁的六點或標題列空白處拖曳。Windows 版會記住放開的位置，使用「−」最小化或「×」關閉。按 Ctrl + Q 可重新叫出。</p></li>
-<li><h3>指定提醒時間</h3><p>不選時間也會列入待辦。需要定時通知才勾「指定時間」，或在清單按時鐘調整。有時間的項目依到期順序排在前面。</p></li>
+<li><h3>指定提醒時間</h3><p>不選時間也會列入待辦。需要定時通知才勾「指定時間」，或在清單按時鐘調整。重要項目優先，同級項目依到期順序排列。</p></li>
 <li><h3>找回舊便簽</h3><p>舊版沒有加入提醒的便簽和自動儲存的文字草稿，會放在「僅記錄」。點左邊的加號即可加入待辦。按「⋯」可移動與歸類、建立副本、分享連結或刪除。</p></li>
 <li><h3>把清單留在桌面</h3><p>按清單下方的「獨立視窗」，或點一下 Windows 系統匣的紙間圖示。小窗不另佔工作列按鈕，最小化後按 Ctrl + Q 叫回。即使主視窗關閉，置頂小窗仍可使用。</p></li>
 <li><h3>完成或調整</h3><p>勾選後，便簽會移到「已完成」，取消勾選即可恢復。點標題看原文，點時鐘或在小窗按「⋯」調整時間。取消追蹤後可到「僅記錄」找回。</p></li>
@@ -176,6 +183,7 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <p class="tip"><strong>要收到到期提示，請保持主視窗或提醒小窗開啟。</strong> 只留系統匣時，下次開啟才會看到逾期項目。電腦休眠也可能延後提示。</p>
 </article>
 <article id="calendar"><h2><small>04</small>日曆與行程</h2>
+<p>全天行程可指定結束日，包含最後一天。桌機可以拖曳自建行程改期，或移到週、日檢視的時段。日曆也會顯示指定時間的待辦，按「⋯ → 隱藏待辦」即可收起。行程詳細資訊可直接記帳，系統會帶入日期與關聯。</p>
 <dl>
 <dt>月曆</dt><dd>點日期數字或格內空白處新增行程。點已經排好的行程即可開啟內容，關閉後回到月曆。</dd>
 <dt>週曆與單日</dt><dd>點上方日期建立全天行程。點時間格會自動帶入開始時間，點「全天」列可新增全天行程。</dd>
@@ -201,7 +209,7 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <div>儲存便簽並加入待辦<kbd>Ctrl + Enter</kbd></div>
 <div>紙間計算機<kbd>Alt + C</kbd></div>
 <div>Windows 計算機<kbd>Ctrl + Alt + C</kbd></div>
-<div>搜尋筆記<kbd>Ctrl + K</kbd></div>
+<div>全域搜尋<kbd>Ctrl + K</kbd></div>
 <div>開啟指令<kbd>Ctrl + /</kbd></div>
 <div>側欄頁面重新命名<kbd>F2</kbd></div>
 <div>插入子頁面<kbd>/page</kbd></div>
@@ -211,16 +219,20 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <p>Windows 系統匣程式執行時，在其他程式中也能按 Ctrl + Q 叫出置頂小窗，或按 Ctrl + Alt + C 開啟 Windows 計算機。網頁版限頁內使用，瀏覽器若已占用快捷鍵，可直接點「便簽與提醒」。若快速便簽的按鍵與其他程式衝突，可把 <code>hotkey.txt</code> 裡的 Q 改成其他單一英文字母，再完整結束並重開紙間。</p>
 </article>
 <article id="data"><h2><small>07</small>儲存與同步</h2>
+<p><strong>備份與還原</strong>　開啟「設定 → 資料 → 管理資料」。工作空間有資料時，紙間每天開啟時在本機建立快照，保留 7 天。可匯出 JSON 到其他裝置，還原時只補入缺少的項目。檔案含明文筆記與帳務，請妥善保管。帳密頁面及外部匯入的日曆行程不在備份內。</p>
+<p><strong>找回誤刪或改錯的內容</strong>　左側「資源回收桶」會保留 30 天。歷史版本每篇最多 10 版，兩分鐘內的編輯合併計算。同步時若兩端都修改同一項，可從「同步衝突」另存未採用的版本。這些紀錄只留在該裝置，帳密頁面不會保留。清除瀏覽器資料前請先匯出備份。</p>
 <p><strong>筆記保存在這台電腦的 Windows 使用者設定檔。</strong> 可攜版使用專屬的 Edge 資料夾，與一般瀏覽器和網頁版分開。請保留 <code>%LOCALAPPDATA%\Folio\Browser</code>，清除這裡的資料可能造成筆記遺失。</p>
 <p>要分享軟體給朋友，請直接傳送本頁網址或原始 ZIP。不要把自己的瀏覽器設定檔一起傳出去。</p>
 <p class="tip"><strong>Google 同步仍在測試。</strong> 目前只有獲准的 Google 帳號能同步。其他人可直接離線使用所有本機功能。</p>
 <p>已有測試資格的使用者可在「帳號與同步」登入 Google。先在原裝置確認「已同步」，再到另一台裝置登入相同帳號。首次登入會沿用本機的筆記和便簽。點左上角的 Google 頭像或信箱首字母，選「切換 Google 帳號」，即可切換到另一個帳號的獨立工作空間。切換前請確認「已同步」。切換或登出後，本機資料仍會保留。授權過期或重開程式後可能需要再登入。Google 日曆要另外授權。</p>
 </article>
 <article id="updates"><h2><small>08</small>更新與設定</h2>
+<p>手機和平板可使用「設定 → 一般 → 安裝說明」。在 iPhone 或 iPad 上，用 Safari 開啟有權存取的網頁版，再選「分享 → 加入主畫面」。各裝置的本機資料互相獨立，可使用備份檔移轉，或在有 Google 同步權限時登入同一帳號。</p>
+<p>移除 Windows 安裝版時，先關閉開機啟動並從系統匣結束紙間，再移除開始功能表捷徑及 <code>%LOCALAPPDATA%\Programs\Folio</code> 資料夾。請保留存放筆記的瀏覽器資料夾。</p>
 <dl><dt>第一次升級</dt><dd>從 1.2.0 或更舊版本升級時，請關閉視窗並從系統匣結束紙間。從<a href="https://github.com/KevinQTLai/folio-releases/releases/latest">發行頁</a>下載 1.3.0 以上的完整 ZIP，解壓到新資料夾再開啟 Folio.exe。自訂快捷鍵可複製原本的 hotkey.txt。</dd>
-<dt>自動更新</dt><dd>啟動後及每六小時自動檢查、下載並驗證新版，免登入 GitHub。可到「設定 → 版本更新 → 查看更新」手動檢查。開啟「開機啟動」後登入 Windows 也會檢查。</dd>
+<dt>自動更新</dt><dd>啟動後及每六小時自動檢查、下載並驗證新版，免登入 GitHub。可到「設定 → 一般 → 版本更新 → 查看更新」手動檢查。開啟「開機啟動」後登入 Windows 也會檢查。</dd>
 <dt>套用更新</dt><dd>小更新在下次啟動紙間背景程式時套用。主版本或啟動器變更時，按「立即更新並重新啟動」。新版啟動失敗會自動回復先前版本。筆記、帳號工作空間與個人設定會保留，Google 同步可能需重新登入。</dd>
-<dt>開機啟動</dt><dd>在「設定 → 開機啟動」開啟後，登入 Windows 就會自動開啟紙間。搬移程式後請在新位置重新啟用，移除程式前請先關閉這項設定。</dd></dl>
+<dt>開機啟動</dt><dd>在「設定 → 一般 → 開機啟動」開啟後，登入 Windows 就會自動開啟紙間。搬移程式後請在新位置重新啟用，移除程式前請先關閉這項設定。</dd></dl>
 </article>
 <article id="faq"><h2><small>09</small>常見問題</h2>
 <details><summary>下載後找不到 Folio.exe？</summary><p>請選本頁的「下載 Windows 版」。若從 GitHub 下載，請在 Assets 選 <code>Folio-Windows-Product.zip</code>，完整解壓後即可看到程式。Source code 壓縮檔不含啟動器。</p></details>
@@ -234,7 +246,7 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <p>使用上有任何問題或建議，歡迎來信。請附上紙間版本、Windows 版本和發生問題的步驟。若附上截圖，請先遮住私人筆記與帳號資料。</p>
 <a class="mail" href="mailto:tomclancy2033@gmail.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>tomclancy2033@gmail.com</a>
 </article>
-<footer><span>紙間 Folio　·　Windows 1.6.0</span><a href="#top">回到頁首</a></footer>
+<footer><span>紙間 Folio　·　Windows 2.0.0</span><a href="#top">回到頁首</a></footer>
 </main></div>
 <script>
 'use strict';
