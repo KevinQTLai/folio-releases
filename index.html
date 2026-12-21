@@ -156,6 +156,7 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <dt>新增子頁面</dt><dd>將游標移到左側頁面，按旁邊的「＋」。也可以在內文輸入 <code>/page</code>。點編輯器上方的路徑可回到上一層。</dd>
 <dt>插入內容</dt><dd>在新的一行輸入 <kbd>/</kbd>，接著輸入「待辦」「標題」或「圖片」。用方向鍵選擇，按 <kbd>Enter</kbd> 插入，按 <kbd>Esc</kbd> 收起。</dd>
 <dt>整理頁面</dt><dd>在側欄頁面上按右鍵或「⋯」，可以重新命名、加入最愛、移動、建立副本或刪除。變更封面時可用內建插畫、搜尋圖庫或上傳自己的圖片。</dd>
+<dt>介面風格</dt><dd>預設使用「山嵐」配色和湖畔插畫。開啟「設定 → 閱讀與便簽外觀 → 調整外觀」，將「介面風格」切回「經典」，即可恢復原本的配色與插畫。這項設定只套用在目前裝置。</dd>
 <dt>字型與大小</dt><dd>開啟「設定 → 閱讀與便簽外觀 → 調整外觀」，用預覽選擇筆記字型和字級。已手動指定字型或大小的段落保留原格式。</dd>
 <dt>加密帳密表</dt><dd>從首頁選「帳密表」或輸入 <code>/vault</code>。建立至少 12 個字元的密語並妥善保管，遺失後無法復原。可搜尋服務、網址與帳號，分別複製帳號和密碼。展開「產生隨機密碼」可選擇長度與符號。按「加密儲存」後再鎖定，閒置 5 分鐘會自動鎖定。複製的密碼可能留在系統剪貼簿記錄。</dd>
 <dt>解除或啟用加密</dt><dd>解鎖後，點「解除加密」，再次輸入目前密語並確認。也可以在建立時另選「建立未加密帳密表」。未加密的密碼會以明文存於筆記，開啟同步時也會存到 Google Drive。任何能讀取資料的人都能取得密碼。按「啟用加密」可重新設定密語，舊副本仍可能有明文。含帳密表的頁面無法分享快照。</dd>
@@ -164,12 +165,13 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 </dl>
 </article>
 <article id="tasks"><h2><small>03</small>便籤與提醒</h2>
-<p>按 <kbd>Ctrl + Q</kbd> 開啟「便簽與提醒」。在上方輸入，紙間就會自動記錄時間並儲存。按「完成便簽」或 <kbd>Ctrl + Enter</kbd> 開始下一張。便簽只列在左側「便簽」，移入一般筆記本後才會出現在「所有筆記」。</p>
+<p>按 <kbd>Ctrl + Q</kbd> 開啟「便簽與提醒」。在上方輸入，紙間就會自動記錄時間並儲存。按「完成便簽」或 <kbd>Ctrl + Enter</kbd> 直接加入待辦提醒。若只想留文字，按「僅記錄」。在左側「工作空間」點「便簽」，可切換「待辦」、「已完成」和「僅記錄」。移入一般筆記本後才會出現在「所有筆記」。</p>
 <ol>
 <li><h3>自訂小窗</h3><p>點右上角「Aa」調整便簽大小與不透明度。按住標題旁的六點或標題列空白處拖曳。Windows 版會記住放開的位置，使用「−」最小化或「×」關閉。按 Ctrl + Q 可重新叫出。</p></li>
-<li><h3>加入提醒</h3><p>在輸入框下方勾選「加入提醒」，便簽就會出現在同一個小窗的清單。時間可留白，指定時間的項目會按到期順序排列。</p></li>
-<li><h3>把清單留在桌面</h3><p>按清單下方的「獨立視窗」，或點一下 Windows 系統匣裡的勾選圖示。即使主視窗關閉，置頂小窗仍可使用。</p></li>
-<li><h3>完成或調整</h3><p>勾選後，項目會移入「已完成」，可隨時展開恢復。點標題查看原文，點「⋯」調整時間或取消追蹤，原便簽會保留。</p></li>
+<li><h3>指定提醒時間</h3><p>不選時間也會列入待辦。需要定時通知才勾「指定時間」，或在清單按時鐘調整。有時間的項目依到期順序排在前面。</p></li>
+<li><h3>找回舊便簽</h3><p>舊版沒有加入提醒的便簽和自動儲存的文字草稿，會放在「僅記錄」。點左邊的加號即可加入待辦。按「⋯」可移動與歸類、建立副本、分享連結或刪除。</p></li>
+<li><h3>把清單留在桌面</h3><p>按清單下方的「獨立視窗」，或點一下 Windows 系統匣的紙間圖示。小窗不另佔工作列按鈕，最小化後按 Ctrl + Q 叫回。即使主視窗關閉，置頂小窗仍可使用。</p></li>
+<li><h3>完成或調整</h3><p>勾選後，便簽會移到「已完成」，取消勾選即可恢復。點標題看原文，點時鐘或在小窗按「⋯」調整時間。取消追蹤後可到「僅記錄」找回。</p></li>
 </ol>
 <p class="tip"><strong>要收到到期提示，請保持主視窗或提醒小窗開啟。</strong> 只留系統匣時，下次開啟才會看到逾期項目。電腦休眠也可能延後提示。</p>
 </article>
@@ -196,7 +198,7 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 </article>
 <article id="keys"><h2><small>06</small>常用快捷鍵</h2>
 <div class="keys"><div>便簽與提醒<kbd>Ctrl + Q</kbd></div>
-<div>完成這張便簽<kbd>Ctrl + Enter</kbd></div>
+<div>儲存便簽並加入待辦<kbd>Ctrl + Enter</kbd></div>
 <div>紙間計算機<kbd>Alt + C</kbd></div>
 <div>Windows 計算機<kbd>Ctrl + Alt + C</kbd></div>
 <div>搜尋筆記<kbd>Ctrl + K</kbd></div>
@@ -222,7 +224,7 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 </article>
 <article id="faq"><h2><small>09</small>常見問題</h2>
 <details><summary>下載後找不到 Folio.exe？</summary><p>請選本頁的「下載 Windows 版」。若從 GitHub 下載，請在 Assets 選 <code>Folio-Windows-Product.zip</code>，完整解壓後即可看到程式。Source code 壓縮檔不含啟動器。</p></details>
-<details><summary>關閉視窗後，怎麼重新開啟紙間？</summary><p>雙擊系統匣裡的書本圖示。若沒看到，請展開右下角隱藏的圖示。勾選圖示則用來開啟便簽與提醒。</p></details>
+<details><summary>關閉視窗後，怎麼重新開啟紙間？</summary><p>Windows 系統匣裡有一個紙間圖示。點一下開便簽與提醒，雙擊開筆記本，右鍵可選擇功能。若沒看到，請展開右下角隱藏的圖示。</p></details>
 <details><summary>看到連接埠 5173 已被使用，怎麼辦？</summary><p>先檢查系統匣是否還有舊版紙間在執行。若有，請結束紙間背景程式後再試。若其他程式也在使用這個連接埠，請先確認它的用途。</p></details>
 <details><summary>Windows 出現安全性警告，該怎麼做？</summary><p>目前執行檔尚未取得 Windows 程式碼簽章。請到官方發行頁確認來源與 ZIP 的 SHA-256。來源無法確認時請勿執行，也不要停用防護。</p></details>
 <details><summary>換電腦後，為什麼筆記沒有一起出現？</summary><p>ZIP 只包含程式。若未完成雲端同步，筆記仍在原本的裝置上。請先保留原裝置資料，再查看<a href="#data">儲存與同步</a>。</p></details>
@@ -232,7 +234,7 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <p>使用上有任何問題或建議，歡迎來信。請附上紙間版本、Windows 版本和發生問題的步驟。若附上截圖，請先遮住私人筆記與帳號資料。</p>
 <a class="mail" href="mailto:tomclancy2033@gmail.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>tomclancy2033@gmail.com</a>
 </article>
-<footer><span>紙間 Folio　·　Windows 1.5.0</span><a href="#top">回到頁首</a></footer>
+<footer><span>紙間 Folio　·　Windows 1.6.0</span><a href="#top">回到頁首</a></footer>
 </main></div>
 <script>
 'use strict';
