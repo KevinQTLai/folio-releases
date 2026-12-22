@@ -144,6 +144,7 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 </g></svg></div>
 <p id="empty" role="status" hidden>找不到這個關鍵字。<button type="button">顯示全部章節</button></p>
 <article id="start"><h2><small>01</small>快速開始</h2>
+<p><strong>版本編號調整</strong>　Windows 版改稱 0.2，網頁與 iPhone 主畫面版為 0.3。原有使用者請用程式內的「檢查更新」，舊版可能會顯示內部更新編號 2.0.1。更新後請到設定確認版本，無須移除程式或清除筆記。</p>
 <p><strong>第一次使用 Windows 版</strong>　<a href="https://github.com/KevinQTLai/folio-releases/releases/latest/download/Folio-Setup.exe">下載安裝程式 Folio-Setup.exe</a>，確認安裝後從開始功能表開啟「紙間 Folio」。只會安裝到目前使用者帳號。若偏好可攜版，請依下方步驟操作。兩種方式擇一即可。</p>
 <p>此版本尚無 Windows 發行者憑證，可能出現 SmartScreen 提醒。請確認檔案來自紙間發行頁，來源不明時請勿執行。已安裝的使用者請從程式內更新。</p>
 <ol>
@@ -183,6 +184,7 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <p class="tip"><strong>要收到到期提示，請保持主視窗或提醒小窗開啟。</strong> 只留系統匣時，下次開啟才會看到逾期項目。電腦休眠也可能延後提示。</p>
 </article>
 <article id="calendar"><h2><small>04</small>日曆與行程</h2>
+<p><strong>手機滑動日曆</strong>　在月曆格子上向左滑到下一個月，向右滑回上個月。單日檢視同樣能滑動換日。週檢視左右捲動可看同週其他天，滑上方的日期標題可切換整週。點一下空白日期或時段可以新增行程，點行程可看詳細資訊。</p>
 <p>全天行程可指定結束日，包含最後一天。桌機可以拖曳自建行程改期，或移到週、日檢視的時段。日曆也會顯示指定時間的待辦，按「⋯ → 隱藏待辦」即可收起。行程詳細資訊可直接記帳，系統會帶入日期與關聯。</p>
 <dl>
 <dt>月曆</dt><dd>點日期數字或格內空白處新增行程。點已經排好的行程即可開啟內容，關閉後回到月曆。</dd>
@@ -227,7 +229,8 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <p>已有測試資格的使用者可在「帳號與同步」登入 Google。先在原裝置確認「已同步」，再到另一台裝置登入相同帳號。首次登入會沿用本機的筆記和便簽。點左上角的 Google 頭像或信箱首字母，選「切換 Google 帳號」，即可切換到另一個帳號的獨立工作空間。切換前請確認「已同步」。切換或登出後，本機資料仍會保留。授權過期或重開程式後可能需要再登入。Google 日曆要另外授權。</p>
 </article>
 <article id="updates"><h2><small>08</small>更新與設定</h2>
-<p>手機和平板可使用「設定 → 一般 → 安裝說明」。在 iPhone 或 iPad 上，用 Safari 開啟有權存取的網頁版，再選「分享 → 加入主畫面」。各裝置的本機資料互相獨立，可使用備份檔移轉，或在有 Google 同步權限時登入同一帳號。</p>
+<p><strong>iPhone 主畫面版 0.3</strong>　用 Safari 開啟紙間測試網址。無須登入 ChatGPT 或 Google。點「先離線使用」即可試用。若要安裝，選「分享 → 加入主畫面」，開啟「打開為網頁 App」再點「加入」。從主畫面開啟後再開始記錄。等頁尾顯示「已備妥離線開啟」後可離線使用。</p>
+<p>點下方「＋」新增筆記、便簽、行程或帳務。雲朵會顯示 Google 同步狀態。如果電腦已有筆記，先確認電腦同步完成，再到主畫面版登入同一 Google 帳號。也可以在左上角選單的「備份與還原」從檔案補回缺少的項目。Safari 與主畫面版可能各自保存本機資料。</p>
 <p>移除 Windows 安裝版時，先關閉開機啟動並從系統匣結束紙間，再移除開始功能表捷徑及 <code>%LOCALAPPDATA%\Programs\Folio</code> 資料夾。請保留存放筆記的瀏覽器資料夾。</p>
 <dl><dt>第一次升級</dt><dd>從 1.2.0 或更舊版本升級時，請關閉視窗並從系統匣結束紙間。從<a href="https://github.com/KevinQTLai/folio-releases/releases/latest">發行頁</a>下載 1.3.0 以上的完整 ZIP，解壓到新資料夾再開啟 Folio.exe。自訂快捷鍵可複製原本的 hotkey.txt。</dd>
 <dt>自動更新</dt><dd>啟動後及每六小時自動檢查、下載並驗證新版，免登入 GitHub。可到「設定 → 一般 → 版本更新 → 查看更新」手動檢查。開啟「開機啟動」後登入 Windows 也會檢查。</dd>
@@ -246,7 +249,7 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <p>使用上有任何問題或建議，歡迎來信。請附上紙間版本、Windows 版本和發生問題的步驟。若附上截圖，請先遮住私人筆記與帳號資料。</p>
 <a class="mail" href="mailto:tomclancy2033@gmail.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>tomclancy2033@gmail.com</a>
 </article>
-<footer><span>紙間 Folio　·　Windows 2.0.0</span><a href="#top">回到頁首</a></footer>
+<footer><span>紙間 Folio　·　Windows 0.2</span><a href="#top">回到頁首</a></footer>
 </main></div>
 <script>
 'use strict';

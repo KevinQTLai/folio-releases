@@ -1,6 +1,10 @@
 # 紙間 Folio
 
-完全免費的繁體中文 Windows 筆記本。筆記保存在自己的電腦，可離線使用。支援子頁面、快速便簽、置頂提醒、行事曆及試算表。
+完全免費的繁體中文筆記本。筆記保存在自己的電腦，可離線使用。支援子頁面、快速便簽、置頂提醒、行事曆及試算表。
+
+[開啟網頁與 iPhone 0.3](https://folio-inknote-7k3q.kvlai.chatgpt.site/)　｜　[安裝 Windows 0.2](https://github.com/KevinQTLai/folio-releases/releases/latest/download/Folio-Setup.exe)
+
+iPhone 可用 Safari 的「分享 → 加入主畫面」。目前提供網頁版，App Store 尚未上架。Windows 使用者可直接在紙間內檢查更新，舊版可能顯示內部編號 2.0.1。請保留既有資料。
 
 **[下載 Windows 可攜版](https://github.com/KevinQTLai/folio-releases/releases/latest/download/Folio-Windows-Product.zip)**　｜　[閱讀使用指南](https://kevinqtlai.github.io/folio-releases/)　｜　[發行紀錄](https://github.com/KevinQTLai/folio-releases/releases)
 
