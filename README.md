@@ -2,15 +2,17 @@
 
 完全免費的繁體中文筆記本。筆記保存在自己的電腦，可離線使用。支援子頁面、快速便簽、置頂提醒、行事曆及試算表。
 
-[開啟網頁與 iPhone 0.3](https://folio-inknote-7k3q.kvlai.chatgpt.site/)　｜　[安裝 Windows 0.2](https://github.com/KevinQTLai/folio-releases/releases/latest/download/Folio-Setup.exe)
+[開啟網頁與 iPhone 0.3](https://folio-inknote-7k3q.kvlai.chatgpt.site/)　｜　[安裝 Windows 0.2.1](https://github.com/KevinQTLai/folio-releases/releases/latest/download/Folio-Setup.exe)
 
-iPhone 可用 Safari 的「分享 → 加入主畫面」。目前提供網頁版，App Store 尚未上架。Windows 使用者可直接在紙間內檢查更新，舊版可能顯示內部編號 2.0.1。請保留既有資料。
+iPhone 可用 Safari 的「分享 → 加入主畫面」。目前提供網頁版，App Store 尚未上架。Windows 0.2.1 把視窗控制整合進筆記本與便簽工具列。拖曳空白處即可移動視窗，連按兩下能放大或還原。
+
+**更新現有版本**　開啟「設定 → 一般 → 查看更新 → 檢查更新」。下載並驗證完成後，按「立即更新並重新啟動」。舊版顯示的 2.0.2 是內部更新編號，重啟後會看到 0.2.1。已支援程式內更新的版本無須重裝，會保留筆記及設定。
 
 **[下載 Windows 可攜版](https://github.com/KevinQTLai/folio-releases/releases/latest/download/Folio-Windows-Product.zip)**　｜　[閱讀使用指南](https://kevinqtlai.github.io/folio-releases/)　｜　[發行紀錄](https://github.com/KevinQTLai/folio-releases/releases)
 
 1. 下載 `Folio-Windows-Product.zip`，按右鍵選「全部解壓縮」。
 2. 雙擊 `Folio.exe`，選「先離線使用」。請保留同一層的 `dist` 資料夾。
-3. 隨附的 `使用說明.html` 可離線閱讀。更新時先從 Windows 系統匣完全結束紙間背景程式。
+3. 隨附的 `使用說明.html` 可離線閱讀。若舊版沒有程式內更新，請先從 Windows 系統匣完全結束紙間背景程式，再從完整解壓縮的新版資料夾開啟。
 
 需要 Windows、Microsoft Edge 及 .NET Framework 4.x。Google 同步與日曆整合目前只對獲准的測試帳號開放。執行檔尚未取得 Windows 程式碼簽章。請從本頁的發行連結下載，並核對發行頁的檔案雜湊。
 
