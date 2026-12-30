@@ -1,14 +1,14 @@
 # 紙間 Folio
 
-**視窗全白時**　0.2.6 會自動嘗試恢復，也可在系統匣以右鍵點紙間，選「設定 → 修復白畫面（本次使用標準視窗）」。舊版若無法按更新，請先儲存其他視窗的工作，從系統匣結束紙間背景程式，關閉剩下的紙間視窗，將[新版可攜包](https://github.com/KevinQTLai/folio-releases/releases/latest/download/Folio-Windows-Product.zip)解壓到新資料夾再開啟。請保留原有本機資料。
+**視窗全白時**　從 0.2.6 起，紙間會自動嘗試恢復，也可在系統匣以右鍵點紙間，選「設定 → 修復白畫面（本次使用標準視窗）」。舊版若無法按更新，請先儲存其他視窗的工作，從系統匣結束紙間背景程式，關閉剩下的紙間視窗，將[新版可攜包](https://github.com/KevinQTLai/folio-releases/releases/latest/download/Folio-Windows-Product.zip)解壓到新資料夾再開啟。請保留原有本機資料。
 
 完全免費的繁體中文筆記本。筆記保存在自己的電腦，可離線使用。支援子頁面、快速便簽、置頂提醒、行事曆及試算表。
 
-[開啟網頁與 iPhone 0.3](https://folio-inknote-7k3q.kvlai.chatgpt.site/)　｜　[安裝 Windows 0.2.6](https://github.com/KevinQTLai/folio-releases/releases/latest/download/Folio-Setup.exe)
+[開啟網頁與 iPhone 0.3](https://folio-inknote-7k3q.kvlai.chatgpt.site/)　｜　[安裝 Windows 0.2.7](https://github.com/KevinQTLai/folio-releases/releases/latest/download/Folio-Setup.exe)
 
-iPhone 可用 Safari 的「分享 → 加入主畫面」。目前提供網頁版，App Store 尚未上架。Windows 0.2.6 修正筆記本和便簽啟動時整片空白的問題。每次開啟紙間都會檢查新版，有更新時可先看改動，再決定是否重新啟動。
+iPhone 可用 Safari 的「分享 → 加入主畫面」。目前提供網頁版，App Store 尚未上架。筆記可自訂整頁字型、字級和文字色。選取文字或點圖片、表格，會顯示對應工具。便簽與提醒按時間分組，按「收合輸入」可專心看清單。每次開啟紙間都會檢查新版，有更新時可先看改動，再決定是否重新啟動。
 
-**更新現有版本**　先儲存並關閉額外的筆記本和便簽視窗，只留一個主視窗。開啟「設定 → 一般 → 查看更新 → 檢查更新」。下載並驗證完成後，按「立即更新並重新啟動」。舊版顯示的 2.0.7 是內部更新編號，重啟後會看到 0.2.6。若上次更新退回 0.2，再次檢查即可取得修正版。會保留原來的筆記及設定。
+**更新現有版本**　先儲存並關閉額外的筆記本和便簽視窗，只留一個主視窗。開啟「設定 → 一般 → 查看更新 → 檢查更新」。下載並驗證完成後，按「立即更新並重新啟動」。舊版顯示的 2.0.8 是內部更新編號，重啟後會看到 0.2.7。若上次更新退回 0.2，再次檢查即可取得修正版。會保留原來的筆記及設定。
 
 **[下載 Windows 可攜版](https://github.com/KevinQTLai/folio-releases/releases/latest/download/Folio-Windows-Product.zip)**　｜　[閱讀使用指南](https://kevinqtlai.github.io/folio-releases/)　｜　[發行紀錄](https://github.com/KevinQTLai/folio-releases/releases)
 
