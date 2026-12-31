@@ -144,8 +144,8 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 </g></svg></div>
 <p id="empty" role="status" hidden>找不到這個關鍵字。<button type="button">顯示全部章節</button></p>
 <article id="start"><h2><small>01</small>快速開始</h2>
-<p><strong>Windows 視窗操作</strong>　筆記本與便簽的工具列貼齊視窗頂端。按住頂部工具列的空白處移動紙間或便簽。按兩下可放大或還原，拖曳邊角可調整大小。右側依序為最小化、放大／還原和關閉。關閉前會儲存編輯內容，系統匣仍可叫回紙間。若無法套用自訂工具列，仍可使用原有視窗按鈕。</p>
-<p><strong>版本編號調整</strong>　Windows 版為 0.2.8，網頁與 iPhone 主畫面版為 0.3。原有使用者請用程式內的「檢查更新」，舊版可能會顯示內部更新編號 2.0.9。更新後請到設定確認版本，無須移除程式或清除筆記。</p>
+<p><strong>Windows 視窗操作</strong>　筆記本與便簽的工具列貼齊視窗頂端。按住頂部工具列的空白處移動紙間或便簽。Windows 開啟視窗貼齊後，將主視窗拖至左右邊緣可佔半邊，拖至角落可佔四分之一，拖到頂端可最大化。也可用 Windows 鍵加方向鍵。便簽小窗維持自由移動和置頂。按兩下可放大或還原，拖曳邊角可調整大小。右側依序為最小化、放大／還原和關閉。關閉前會儲存編輯內容，系統匣仍可叫回紙間。若無法套用自訂工具列，仍可使用原有視窗按鈕。</p>
+<p><strong>版本編號調整</strong>　Windows 版為 0.2.9，網頁與 iPhone 主畫面版為 0.3。原有使用者請用程式內的「檢查更新」，舊版可能會顯示內部更新編號 2.0.10。更新後請到設定確認版本，無須移除程式或清除筆記。</p>
 <p><strong>第一次使用 Windows 版</strong>　<a href="https://github.com/KevinQTLai/folio-releases/releases/latest/download/Folio-Setup.exe">下載安裝程式 Folio-Setup.exe</a>，確認安裝後從開始功能表開啟「紙間 Folio」。只會安裝到目前使用者帳號。若偏好可攜版，請依下方步驟操作。兩種方式擇一即可。</p>
 <p>此版本尚無 Windows 發行者憑證，可能出現 SmartScreen 提醒。請確認檔案來自紙間發行頁，來源不明時請勿執行。已安裝的使用者請從程式內更新。</p>
 <ol>
@@ -156,6 +156,8 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <p class="tip"><strong>已經有舊版？</strong> 先看<a href="#updates">如何更新</a>。從 1.2.0 或更舊版本升級到 1.3.0，請下載完整 ZIP。</p>
 </article>
 <article id="notes"><h2><small>02</small>筆記與子頁面</h2>
+<p>點右上角「放大編輯」可隱藏側欄並加寬頁面，再按一次還原。選取文字後按 <kbd>Ctrl + B</kbd> 切換粗體，混合粗細時先改為一般字重。</p>
+<p>按 <kbd>Ctrl + F</kbd> 搜尋目前頁面的標題與內文。「⋯」選單也有「在頁面搜尋」。按 Enter 看下一筆，Shift + Enter 回到上一筆，Esc 關閉搜尋。從首頁按 Ctrl + F 或在筆記內按 Ctrl + Shift + F 可搜尋其他筆記和子頁面。全域搜尋不會索引加密帳密。</p>
 <p>首頁列出待辦、今日行程、最近筆記、最愛及本月收支。按「自訂首頁」拖曳或點箭頭排序，每區可選半列、整列或隱藏。從「設定 → 一般 → 啟動頁面」選擇開啟紙間後先看到的畫面。</p>
 <p>拖曳桌機側欄邊界調整寬度，拖動筆記本名稱可以排序。頁面選單可將常用筆記置頂。按 <kbd>Ctrl + K</kbd> 搜尋筆記、待辦、行程、帳務或快速動作，用方向鍵選取後按 Enter。帳密頁面只搜尋標題及分類。</p>
 <p>編輯筆記時，輸入 <code>/remind</code> 設定提醒、<code>/event</code> 排入日曆、<code>/entry</code> 記一筆。已連結的行程和明細可在筆記底部重新開啟。</p>
@@ -163,7 +165,7 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <dt>新增子頁面</dt><dd>將游標移到左側頁面，按旁邊的「＋」。也可以在內文輸入 <code>/page</code>。點編輯器上方的路徑可回到上一層。</dd>
 <dt>插入內容</dt><dd>在新的一行輸入 <kbd>/</kbd>，接著輸入「待辦」「標題」或「圖片」。用方向鍵選擇，按 <kbd>Enter</kbd> 插入，按 <kbd>Esc</kbd> 收起。</dd>
 <dt>整理頁面</dt><dd>在側欄頁面上按右鍵或「⋯」，可以重新命名、加入最愛、移動、建立副本或刪除。變更封面時可用內建插畫、搜尋圖庫或上傳自己的圖片。</dd>
-<dt>介面風格</dt><dd>預設使用「山嵐」配色和湖畔插畫。開啟「設定 → 外觀 → 閱讀與便簽外觀 → 調整外觀」，將「介面風格」切回「經典」，即可恢復原本的配色與插畫。這項設定只套用在目前裝置。</dd>
+<dt>介面風格</dt><dd>預設使用「山嵐」配色和湖畔插畫。開啟「設定 → 外觀 → 閱讀與便簽外觀 → 調整外觀」，在「介面風格」選「晴空」，即可使用白色頁面和淡藍側欄，選「經典」可恢復原本的配色與插畫。這項設定只套用在目前裝置。</dd>
 <dt>這篇筆記的預設格式</dt><dd>用頁面名稱下方的工具列設定字型、字級和文字色。選「預設字型」、「跟隨閱讀設定」與「預設」可恢復原本外觀。每篇筆記可分別設定。</dd>
 <dt>選取文字</dt><dd>反白後可換字型、調整字級、加粗、套用斜體、底線或刪除線。按「A」選擇文字色或醒目底色，按鏈結圖示加入網址，按清除格式鍵可重設。若要直接插入網址，請輸入 <code>/link</code>。</dd>
 <dt>圖片與表格</dt><dd>用 <code>/image</code> 或 <code>/table</code> 插入。點圖片可改寬度、對齊方式、說明或替換圖片。點儲存格可以在底部加列、右側加欄，或設定標題列與標題欄。按「ƒx 公式」進入試算表。窄螢幕可以橫滑工具列。</dd>
@@ -217,7 +219,7 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <p class="tip">可從 Excel 貼上多格文字，或以 <kbd>Ctrl + D</kbd> 向下填滿。每張表格最多 200 列、26 欄，支援同表格計算，無法直接開啟 Excel 活頁簿。</p>
 </article>
 <article id="keys"><h2><small>06</small>常用快捷鍵</h2>
-<div class="keys"><div>便簽與提醒<kbd>Ctrl + Q</kbd></div>
+<div class="keys"><div>搜尋此頁或工作區<kbd>Ctrl + F</kbd></div><div>搜尋整個工作區<kbd>Ctrl + Shift + F</kbd></div><div>切換粗體<kbd>Ctrl + B</kbd></div><div>便簽與提醒<kbd>Ctrl + Q</kbd></div>
 <div>儲存便簽並加入待辦<kbd>Ctrl + Enter</kbd></div>
 <div>紙間計算機<kbd>Alt + C</kbd></div>
 <div>Windows 計算機<kbd>Ctrl + Alt + C</kbd></div>
@@ -246,7 +248,7 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <dt>自動更新</dt><dd>每次開啟筆記本與背景執行期間每六小時，紙間會檢查新版並下載驗證，免登入 GitHub。也可以到「設定 → 一般 → 查看更新」按「檢查更新」。</dd>
 <dt>套用更新</dt><dd>從 0.2.2 起，有新版時會顯示版本、日期與改動。選「立即更新並重新啟動」會先儲存筆記與便簽，選「下次啟動再提醒」可繼續使用目前版本。更新後保留本機資料和設定，Google 可能需要重新登入。</dd>
 <dt>打開紙間後整個視窗變白</dt><dd>從 0.2.6 起，紙間會自動重試顯示。若數秒後仍然全白，請在 Windows 系統匣以右鍵點紙間，選「設定 → 修復白畫面（本次使用標準視窗）」。若舊版看不到選單，先儲存其他視窗的工作，從系統匣選「結束紙間背景程式」，關閉剩下的紙間視窗，再將<a href="https://github.com/KevinQTLai/folio-releases/releases/latest/download/Folio-Windows-Product.zip">新版可攜包</a>完整解壓到新資料夾，執行 Folio.exe。保留原有的本機資料。</dd>
-<dt>更新時遇到連接埠 5173 提示</dt><dd>請先儲存並關閉額外的便簽及筆記視窗，保留一個主視窗。在「設定 → 一般 → 查看更新」檢查並安裝 0.2.8（舊版顯示 2.0.9）。從舊版更新時，紙間可能會關閉並重開自己的視窗。如果仍顯示占用，請儲存並關閉所有紙間視窗，從系統匣結束背景程式，再啟動最新版可攜版。請保留原有筆記資料夾。</dd>
+<dt>更新時遇到連接埠 5173 提示</dt><dd>請先儲存並關閉額外的便簽及筆記視窗，保留一個主視窗。在「設定 → 一般 → 查看更新」檢查並安裝 0.2.9（舊版顯示 2.0.10）。從舊版更新時，紙間可能會關閉並重開自己的視窗。如果仍顯示占用，請儲存並關閉所有紙間視窗，從系統匣結束背景程式，再啟動最新版可攜版。請保留原有筆記資料夾。</dd>
 <dt>開機啟動</dt><dd>在「設定 → 一般 → 開機啟動」開啟後，登入 Windows 就會自動開啟紙間。搬移程式後請在新位置重新啟用，移除程式前請先關閉這項設定。</dd></dl>
 </article>
 <article id="faq"><h2><small>09</small>常見問題</h2>
@@ -261,7 +263,7 @@ footer{justify-content:space-between;gap:12px;padding:24px 0 55px;font-size:.9re
 <p>使用上有任何問題或建議，歡迎來信。請附上紙間版本、Windows 版本和發生問題的步驟。若附上截圖，請先遮住私人筆記與帳號資料。</p>
 <a class="mail" href="mailto:tomclancy2033@gmail.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>tomclancy2033@gmail.com</a>
 </article>
-<footer><span>紙間 Folio　·　Windows 0.2.8</span><a href="#top">回到頁首</a></footer>
+<footer><span>紙間 Folio　·　Windows 0.2.9</span><a href="#top">回到頁首</a></footer>
 </main></div>
 <script>
 'use strict';
